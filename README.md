@@ -29,3 +29,6 @@ The system continuously monitors the front lane using an ultrasonic sensor. When
 
 ## 📌 Status
 Working prototype with real-time obstacle detection and lane switching
+## 🎥 Project Demo
+
+[▶️ Watch Demo Video](https://drive.google.com/file/d/1_WltXTBAa2aPkoCL3vjPdbYenTS9SMOC/view?usp=drivesdk)
